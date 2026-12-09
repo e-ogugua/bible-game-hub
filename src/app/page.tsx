@@ -108,7 +108,7 @@ export default function Home() {
     {
       id: 'adventure',
       title: 'Bible Adventures',
-      description: 'Embark on epic journeys through biblical history',
+      description: 'Play through stories from the Bible',
       icon: Target,
       href: '/adventure',
       color: 'from-purple-500 to-pink-600',
@@ -348,8 +348,7 @@ export default function Home() {
           </h2>
 
           <p className="text-responsive-base text-gray-300 mb-responsive-lg max-w-2xl mx-auto leading-relaxed">
-            Embark on an interactive journey through Scripture with engaging games,
-            challenges, and immersive biblical experiences designed to strengthen your faith.
+            Play Bible games, take quizzes and read stories about the people of Scripture.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3">
