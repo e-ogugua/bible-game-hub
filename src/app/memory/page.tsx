@@ -28,10 +28,8 @@ export default function MemoryGamePage() {
             Scripture Memory Game
           </h1>
           <p className="text-lg text-blue-100 max-w-2xl">
-            Challenge your memory and deepen your biblical knowledge. Choose
-            from multiple game modes and themes to match Bible verses with their
-            references. Features combo systems, streak tracking, and animations
-            for an engaging learning experience.
+            Match Bible verses with their references. Pick a game mode and a theme, then
+            see how many pairs you can find.
           </p>
         </div>
 
@@ -67,7 +65,7 @@ export default function MemoryGamePage() {
             <div className="bg-gradient-to-br from-purple-900/30 to-pink-900/30 rounded-xl p-6 border border-purple-400/20">
               <h3 className="text-lg font-semibold mb-2">Achievement System</h3>
               <p className="text-sm text-blue-200 opacity-75">
-                Unlock badges and rewards for memorizing Scripture
+                Earn badges as you memorize Scripture
               </p>
             </div>
 

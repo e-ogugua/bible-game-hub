@@ -133,7 +133,8 @@ export default function AuthPage() {
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-3 top-1/2 transform -translate-y-1/2 text-blue-400 hover:text-white"
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                className="absolute right-1 top-1/2 transform -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center text-blue-400 hover:text-white"
               >
                 {showPassword ? (
                   <EyeOff className="w-5 h-5" />
@@ -169,7 +170,7 @@ export default function AuthPage() {
         <div className="text-center mt-6">
           <button
             onClick={() => setIsSignUp(!isSignUp)}
-            className="text-blue-300 hover:text-white transition-colors"
+            className="inline-flex min-h-[44px] items-center text-blue-300 hover:text-white transition-colors"
           >
             {isSignUp
               ? 'Already have an account? Sign in'
@@ -181,7 +182,7 @@ export default function AuthPage() {
         <div className="text-center mt-8">
           <Link
             href="/"
-            className="text-blue-300 hover:text-white transition-colors text-sm"
+            className="inline-flex min-h-[44px] items-center text-blue-300 hover:text-white transition-colors text-sm"
           >
             ← Back to Bible Game Hub
           </Link>
